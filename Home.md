@@ -9,3 +9,5 @@
 
 
 ![](https://www.robotlab.com/hubfs/NAO%20V6%20-%20TOP.png)
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-03/blob/master/3-robot.jpg?raw=true)
