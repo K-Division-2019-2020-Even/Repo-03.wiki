@@ -1,6 +1,6 @@
 # Engineering exploration
 ## floor cleaning
-### floor cleaner is help to reduce labour
+### floor cleaner help to reduce labour work
 
 |SI no|content|name|
 |-----|-----|------|
