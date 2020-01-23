@@ -20,8 +20,18 @@ Floor scrubber is a floor cleaning device. It can be simple tools such as floor 
 Tub Mop Bucket is an innovative way to clean your home without much hassle. Made using virgin plastic, this mop is easy to use and durable too. It comes with drainage plug on the side, which helps in draining out the soiled water without having to lift the mop bucket.
 ![](https://images-na.ssl-images-amazon.com/images/I/81KSROuqgXL._SX425_.jpg)
 
-## Have you gone to any DIY Project
+## 3. Have you gone to any DIY Project
 
 Refer to below website
 
-1.
+1.https://www.eeweb.com/featured-projects/floor-cleaning-machine-remote-controlled
+
+2.https://circuitdigest.com/microcontroller-projects/arduino-floor-cleaning-robot
+
+3.https://archive.siasat.com/news/hyderabad-students-mgit-developed-floor-cleaning-machine-1491868/
+
+4.https://www.youtube.com/watch?v=_mMsg4ikuIA
+
+5.https://www.youtube.com/watch?v=UAVKLUAV7-E
+
+6.
