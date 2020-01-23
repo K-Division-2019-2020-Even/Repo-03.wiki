@@ -49,6 +49,13 @@ Refer to below website
 
 ## 4.What all components and sub-components do you feel are needed for your project?List out each component with details you have found out(details can include working principle,construction,interaction aspects).
 
+## Arduino
+Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards ('shields') or breadboards (For prototyping) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers can be programmed using C and C++ programming languages. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project.
+
+
+## DC motor
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current in part of the motor.
 
 
 ## 5.Make sure that the information you collect are recent enough
@@ -61,6 +68,21 @@ Refer to below website
 |4|Stepper motor| Stepper motors are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases"|https://learn.adafruit.com/all-about-stepper-motors|
 |5|Stepper motor driver ULN2003|A stepper drive is the driver circuit that controls how the stepper motor operates. Stepper drives work by sending current through various phases in pulses to the stepper motor|https://www.motioncontroltips.com/faq-what-are-stepper-drives-and-how-do-they-work/|
 
+## 6.What direct solutions are available for the need statements given for you?List all those solutions with images and brief description with proper citation 
 
+## Wet and dry vaccum cleaner
+The Wet and Dry vacuum cleaner is similar to the basic canister cleaner, it is designed to tackle liquid spills as well as dry dirt and dust. It was primarily used for heavy duty jobs, mainly in commercial properties. However, newer, compact models in various sizes have recently been designed by manufacturers for domestic use.
 
+The wet and dry cleaner is handy in any working environment and can also be used around the home to clean just like a normal top rated vacuums, with the added bonus of being able to deal with liquid spillage and damp or wet patches. It can take on all types of dirt and liquid waste, regardless of whether it is indoors or outdoors.
+![](https://images-na.ssl-images-amazon.com/images/I/71QShzLwq8L._SL1500_.jpg)
 
+## 7.Observe in local market,online market,and various labs of the collage and in and around your locality to find out relevant hints and ideas which can be helpful for your project.List out at least 5 such observation ,for each observation give brief description with images. 
+
+## Remote controlled bot
+A remote control vehicle is defined as any vehicle that is teleoperated by a means that does not restrict its motion with an origin external to the device.
+
+![](https://i.ytimg.com/vi/UAVKLUAV7-E/maxresdefault.jpg)
+
+## Automatic floor cleaner
+Automatic floor cleaner is an autonomous robotic machine that helps the user in cleaning their places. Arduino microcontroller is used for the processing and connection of different components like sensors, motors, another IC (L293D) etc.
+![](https://circuitdigest.com/sites/default/files/projectimage_mic/automatic-floor-cleaning-robot-using-arduino-and-ultrasonic.jpg)
