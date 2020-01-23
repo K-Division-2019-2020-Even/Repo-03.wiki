@@ -9,5 +9,19 @@ A mall in Hubballi is facing a shortage of human labour to clean the floor they 
 * solutions available for the need statements given.
 * Cost estimation for the existing solutions.
 
+
 ## 2. What are the existing solution to the problem?
 
+## Floor scrubber
+Floor scrubber is a floor cleaning device. It can be simple tools such as floor mops and floor brushes, or in a form of walk-behind or ride-on machines to clean larger floor areas by injecting water with cleaning solution, scrubbing, and lifting the residuals off the floor.[1][2] With the advancement in robotics, autonomous floor-scrubbing robots are available as well.[3]
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Floor_washer.jpg/1280px-Floor_washer.jpg)
+
+## Tub Mop Bucket 
+Tub Mop Bucket is an innovative way to clean your home without much hassle. Made using virgin plastic, this mop is easy to use and durable too. It comes with drainage plug on the side, which helps in draining out the soiled water without having to lift the mop bucket.
+![](https://images-na.ssl-images-amazon.com/images/I/81KSROuqgXL._SX425_.jpg)
+
+## Have you gone to any DIY Project
+
+Refer to below website
+
+1.
