@@ -34,4 +34,24 @@ Refer to below website
 
 5.https://www.youtube.com/watch?v=UAVKLUAV7-E
 
-6.
+6.https://www.youtube.com/watch?v=JlrvP6vElCk
+
+7.https://www.iaeme.com/MasterAdmin/uploadfolder/IJMET_08_05_072/IJMET_08_05_072.pdf
+
+8.https://www.instructables.com/id/How-to-Make-a-Remote-Controlled-Floor-Cleaning-Rob/
+
+9.https://pepeshowtos.com/how-to-make-remote-controlled-floor-cleaning-machine/
+
+10.https://nevonprojects.com/smart-floor-cleaner-robot-using-android/
+
+## 4.What all components and sub-components do you feel are needed for your project?List out each component with details you have found out(details can include working principle,construction,interaction aspects).
+
+
+
+## 5.Make sure that the information you collect are recent enough
+
+|Sl.no |Components/parts used|mechanism/principle identified|Links|
+|------|---------------------|------------------------------|------|
+|1|Ardino mega|Arduino is an open-source electronics platform based on easy-to-use hardware and software|https://www.arduino.cc/en/guide/introduction|
+
+
