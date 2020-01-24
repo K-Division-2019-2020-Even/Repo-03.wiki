@@ -405,6 +405,14 @@ This machine performs multipurpose operations at the same time with required spe
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRIe5GguHukb5DILLX0TPYZQFulaWiYaU1cn0-MVI_yAol97RDY)
 
+
+## Development of tank cleaning machine
+
+ Aim of this project is to develop a mechanical system for cleaning domestic cylindrical water tank. The mechanical system includes motor, shaft, battery and Arms with brushes. The arms are adjusted according to the dimensions of the tank, once adjusted the machine is switched ON , the motor draws power from the battery and rotates the shaft with low RPM and high torque ,the brushes mounted on the arms starts scrubbing the inner walls of the tank.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT4P4mkeLrLpWg_lFEt61p6yR6F0MjTFsnF9DmHqSrFHcuocWU1)
+
+
 ## Cost estimation
 
 |sl.no|Components|Price|
