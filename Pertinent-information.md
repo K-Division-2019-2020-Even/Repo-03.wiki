@@ -390,4 +390,17 @@ A remote control vehicle is defined as any vehicle that is teleoperated by a mea
 Automatic floor cleaner is an autonomous robotic machine that helps the user in cleaning their places. Arduino microcontroller is used for the processing and connection of different components like sensors, motors, another IC (L293D) etc.
 ![](https://circuitdigest.com/sites/default/files/projectimage_mic/automatic-floor-cleaning-robot-using-arduino-and-ultrasonic.jpg)
 
+## floor cleaner using brush
+
+This is a very good bot which uses waste brushes to clean the floor and its also totally automatic . It uses IR sensor ,ardino board .The IR sensors sense the obstacles and move the robot accordingly
+
+
 ![](https://circuitdigest.com/sites/default/files/inlineimages/automatic-home-cleaning-robot-using-arduino-and-ultrasonic.jpg)
+
+
+## industrial automatic floor cleaner
+
+
+This machine performs multipurpose operations at the same time with required speed and this machine is automatic which is controlled or operated by motor which is run with help of current.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRIe5GguHukb5DILLX0TPYZQFulaWiYaU1cn0-MVI_yAol97RDY)
