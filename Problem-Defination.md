@@ -35,6 +35,9 @@
 |2|Machine should be portable|
 |3|Machine should be user-friendly|
 
+## Problem Definition version 1.1:-
+Design a semiautomatic floor cleaning machine which should clean the floor accurate.It should portable and user-friendly.
+
 ## Identify Constraints 
 
 |Sl.no|Constraints|
@@ -45,6 +48,23 @@
 |4|Machine should run through battery backup|
 |5|Machine should work for 3 hours continuously|
 |6|The cost of Machine should be with in Rs 4000|
+
+## Problem Definition version 1.2:-
+In designing a floor cleaning machine the size of machine must not exceed 3 cubic feet.It should clean the area of 1 m x 1 m per minute.The machine work through battery backup.The machine should work for 3 hours continuously once it is fully charged and budget should not exceed Rs 4000. 
+
+
+## Establish Functions
+
+
+|SI.No|Functions|
+|------|--------|
+|1|Mop the floor|
+|2|Dry the floor after Mopping|
+|3|Machine should work through remote|
+
+
+ ##  Problem Definition version 1.3:-
+ Design a semiautomatic floor cleaning machine.which is able to clean the floor accurately.It should be portable and user friendly.The machine should be light-weight and should not exceed the size of 3 cubic meter.It should be able to clean the area of 1 m x 1 m per minute.Budget to built should not exceed Rs 4000.and it should work for 3 hours continuously once it is fully charged.The machine should work through battery backup.It should indicate if the floor cleaning process is completed and dry after mopping.
 
 
 
