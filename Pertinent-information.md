@@ -374,7 +374,7 @@ The Wet and Dry vacuum cleaner is similar to the basic canister cleaner, it is d
 The wet and dry cleaner is handy in any working environment and can also be used around the home to clean just like a normal top rated vacuums, with the added bonus of being able to deal with liquid spillage and damp or wet patches. It can take on all types of dirt and liquid waste, regardless of whether it is indoors or outdoors.
 ![](https://images-na.ssl-images-amazon.com/images/I/71QShzLwq8L._SL1500_.jpg)
 
-## 7.Observe in local market,online market,and various labs of the collage and in and around your locality to find out relevant hints and ideas which can be helpful for your project.
+## 6.Observe in local market,online market,and various labs of the collage and in and around your locality to find out relevant hints and ideas which can be helpful for your project.
 
 ## Remote controlled bot
 A remote control vehicle is defined as any vehicle that is teleoperated by a means that does not restrict its motion with an origin external to the device.
@@ -384,3 +384,5 @@ A remote control vehicle is defined as any vehicle that is teleoperated by a mea
 ## Automatic floor cleaner
 Automatic floor cleaner is an autonomous robotic machine that helps the user in cleaning their places. Arduino microcontroller is used for the processing and connection of different components like sensors, motors, another IC (L293D) etc.
 ![](https://circuitdigest.com/sites/default/files/projectimage_mic/automatic-floor-cleaning-robot-using-arduino-and-ultrasonic.jpg)
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/automatic-home-cleaning-robot-using-arduino-and-ultrasonic.jpg)
