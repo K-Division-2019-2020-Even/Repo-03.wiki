@@ -3,7 +3,7 @@
 # Need statement
 A mall in Hubballi is facing a shortage of human labour to clean the floor they wish to automate the process by installing floor cleaning bots in the mall.There is a need to design a robot which helps in maintaining cleanliness in the mall.
 
-## 1. What  kind of information sources to be searched?
+## 1. Information sources to be searched?
 * DIY projects .
 * What all  components and sub-components are needed for the project.
 * solutions available for the need statements given.
@@ -11,7 +11,7 @@ A mall in Hubballi is facing a shortage of human labour to clean the floor they 
 
 
 
-## 2. What are the existing solution to the problem?
+## 2. Existing solution to the problem.
 
 ## Floor scrubber
 Floor scrubber is a floor cleaning device. It can be simple tools such as floor mops and floor brushes, or in a form of walk-behind or ride-on machines to clean larger floor areas by injecting water with cleaning solution, scrubbing, and lifting the residuals off the floor.[1][2] With the advancement in robotics, autonomous floor-scrubbing robots are available as well.[3]
@@ -23,9 +23,8 @@ Tub Mop Bucket is an innovative way to clean your home without much hassle. Made
 
 
 
-## 3. Have you gone to any DIY Project
+## 3. Reference to DIY Projects
 
-Refer to below website
 
 1.https://www.eeweb.com/featured-projects/floor-cleaning-machine-remote-controlled
 
@@ -47,8 +46,7 @@ Refer to below website
 
 10.https://nevonprojects.com/smart-floor-cleaner-robot-using-android/
 
-## 4.What all components and sub-components do you feel are needed for your project?List out each component with details you have found out(details can include working principle,construction,interaction aspects).
-
+## 4.Components and sub-components  needed for your project.
 ## Arduino
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards ('shields') or breadboards (For prototyping) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers can be programmed using C and C++ programming languages. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project.
 
