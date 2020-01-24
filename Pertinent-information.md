@@ -3,6 +3,11 @@
 # Need statement
 A mall in Hubballi is facing a shortage of human labour to clean the floor they wish to automate the process by installing floor cleaning bots in the mall.There is a need to design a robot which helps in maintaining cleanliness in the mall.
 
+# Introduction
+
+Keeping our living space clean and organised ensures it is safe and non hazardous.we will keep dust and other allergens out of our living area.Regular cleaning keeps our home free of dust and makes it much better environment overall for our family,particularly anyone with allergies.
+                       While cleaning getting to nasty little unreachable spaces can be a big pain.Though a small but smart mopping machines are now out there.It is possible for us to make our own little cleaner that will mop our floor by just few clicks and tabs on our smart phone.Many of malls in our locality are facing shortage of human labour to clean the floor.So we wish to automate this process by installing floor cleaning bots in the malls.Thus by designing these bots we can save time and overcome the shortage of human labour.
+    
 ## 1. Information sources to be searched.
 * DIY projects .
 * What all  components and sub-components are needed for the project.
