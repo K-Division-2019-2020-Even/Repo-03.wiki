@@ -404,3 +404,15 @@ This is a very good bot which uses waste brushes to clean the floor and its also
 This machine performs multipurpose operations at the same time with required speed and this machine is automatic which is controlled or operated by motor which is run with help of current.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRIe5GguHukb5DILLX0TPYZQFulaWiYaU1cn0-MVI_yAol97RDY)
+
+## Cost estimation
+
+|sl.no|Components|Price|
+|-----|----------|-----|
+|1|Ardino mega|700|
+|2|Dc motor|200*4=800|
+|3|Stepper motor|300|
+|4|IR sensor|200|
+|5|Servo motor|150|
+|6|Other components|1200|
+|-|total|3350|
