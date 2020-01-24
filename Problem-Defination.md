@@ -27,5 +27,25 @@
 |4|Area cleaned in 1 minute|It should clean at least 1 m x 1 m|
 |5|Material to be used|Material used to build,must be non toxic and light-weight|
 
+## 1.3 Identifying Client's Objectives
+
+|Sl.no|Objectives|
+|-----|----------|
+|1|Machine should be semi-automated|
+|2|Machine should be portable|
+|3|Machine should be user-friendly|
+
+## Identify Constraints 
+
+|Sl.no|Constraints|
+|------|-----------|
+|1|Machine should be light-weight and easy to handle|
+|2|Dimension : 1.2 ft x 1.2 ft x 1.2 ft|
+|3|Machine should clean at least 1 m x 1 m area|
+|4|Machine should run through battery backup|
+|5|Machine should work for 3 hours continuously|
+|6|The cost of Machine should be with in Rs 4000|
+
+
 
 
