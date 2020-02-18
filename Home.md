@@ -9,4 +9,3 @@
 |3|Prajwal|01FE19BEC128|1137|
 |4|Abhishek|01FE19BEC135|1144|
 
-![](https://www.robotlab.com/hubfs/NAO%20V6%20-%20TOP.png)
