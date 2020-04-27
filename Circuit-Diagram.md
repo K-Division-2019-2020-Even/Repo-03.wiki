@@ -1,5 +1,5 @@
 ## Traversing Unit
-
+![](https://drive.google.com/a/kletech.ac.in/file/d/19GdCdey2UaLPCSeMLw4E2Uz8hG57GeZL/view?usp=drivesdk)
 
 ## Mopping and Sensing Unit
 
